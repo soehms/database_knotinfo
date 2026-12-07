@@ -26,7 +26,7 @@ jobs:
       # Installs python dependencies
       - name: Python dependencies
         id: python_dependencies
-        run: pip install pandas xlrd xlsx2csv
+        run: pip install pandas xlrd xlsx2csv openpyxl
 
       # Runs a python script searching for new changes in the database
       - name: Create CSV
