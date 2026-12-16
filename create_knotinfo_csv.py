@@ -85,10 +85,7 @@ def convert(path_temp_csv_data, url, filename):
     r"""
     Download a data file in xls or xslx format and convert it to csv.
     """
-    if filename == Names.file_knot.value:
-        excel = filename + '.xlsx'
-    else:
-        excel = filename + '.xls'
+    excel = filename + '.xlsx'
     excel_zip = excel + '.zip'
     csv = filename + '.csv'
     inp = os.path.join(url, excel_zip)
